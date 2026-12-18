@@ -643,8 +643,8 @@ In the **config.tcl** file we have to add the following lines:
 
 ```
 set ::env(LIB_SYNTH) "$::env(OPENLANE_ROOT)/designs/picorv32a/src/sky130_fd_sc_hd__typical.lib"
-set ::env(LIB_SLOWEST) "$::env(OPENLANE_ROOT)/designs/picorv32a/src/sky130_fd_sc_hd__fast.lib"
-set ::env(LIB_FASTEST) "$::env(OPENLANE_ROOT)/designs/picorv32a/src/sky130_fd_sc_hd__slow.lib"
+set ::env(LIB_SLOWEST) "$::env(OPENLANE_ROOT)/designs/picorv32a/src/sky130_fd_sc_hd__slow.lib"
+set ::env(LIB_FASTEST) "$::env(OPENLANE_ROOT)/designs/picorv32a/src/sky130_fd_sc_hd__fast.lib"
 set ::env(LIB_TYPICAL) "$::env(OPENLANE_ROOT)/designs/picorv32a/src/sky130_fd_sc_hd__typical.lib"
 ```
 
@@ -1009,8 +1009,8 @@ read_def /openLANE_flow/designs/picorv32a/runs/31-01_17-21/results/cts/picorv32a
 write_db pico_cts.db
 read_db pico_cts.db
 read_verilog /openLANE_flow/designs/picorv32a/runs/31-01_17-21/results/synthesis/picorv32a.synthesis_cts.v
-read_liberty -max $::env(LIB_FASTEST)
-read_liberty -min $::env(LIB_SLOWEST)
+read_liberty -max $::env(LIB_SLOWEST)
+read_liberty -min $::env(LIB_FASTEST)
 read_sdc /openLANE_flow/designs/picorv32a/src/my_base.sdc
 set_propagated-clock [all_clocks]
 ```
@@ -1256,3 +1256,6 @@ I’m so happy to have joined this workshop and experience the cutting edge tool
 *   Ahmed Ghazy, Efabless
 *   [Timothy Edwards](https://github.com/RTimothyEdwards), Founder, Opencircuitdesign.com
 *   [Nickson P Jose](https://github.com/nickson-jose), Teaching Assistant,VSD Corp. Pvt. Ltd.
+
+
+> **Verification note:** Slow/fast library assignments in the historical workshop example have been corrected to match their variable names, with slow used for maximum delay and fast for minimum delay. Confirm the actual PVT corner metadata and rerun timing before interpreting archived outputs. Inverter rise/fall time measurements also need rechecking against the original waveform, load, slew and measurement thresholds.
