@@ -1,5 +1,7 @@
 # Advanced-Physical-Design-using-OpenLANE-Sky130
 
+> **Scope:** Workshop notes and screenshots; original layout source, RTL and complete flow configurations are not included, so a fresh RTL-to-GDS rerun is not demonstrated here.
+
 
 
 This repository contains all the information present in the Advanced Physical Design using OpenLANE/Sky 130 workshop conducted by VSD.
@@ -333,7 +335,7 @@ To view the actual layout we’ll use the magic tool. To open this file in magic
 
 The default value set for the IO pin mode was 1 which was setting them in random equidistant mode. 
 
-![alt_text](images/image99.png "image_tooltip")
+*Original screenshot is not retained in this repository.*
 
 Ok now lets select this cell and check what layer it is in. You can do that by using the `what` command in the tckon window. Here it shows it is in horizontal metal layer 3. 
 
@@ -445,7 +447,7 @@ So let’s set it: `set ::env(FP_IO_MODEL) 2` and `run_floorplan`.
 
 Now let’s check the **.def** file again. Now as you can see pins are not equidistant anymore. Like this, you can change the variables and run the flow again. 
 
-![alt_text](images/image.png "image_tooltip")
+*Original screenshot is not retained in this repository.*
 
 SPICE deck is a netlist which has component connectivity information, inputs and tap points. In the SPICE deck, we need to define connectivity of the substrate pin(tunes Vth of nmos and pmos) also. 
 
