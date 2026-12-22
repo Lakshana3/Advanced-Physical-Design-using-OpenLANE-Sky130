@@ -1,8 +1,10 @@
 # Advanced-Physical-Design-using-OpenLANE-Sky130
 
-> **Scope:** Workshop notes and screenshots; original layout source, RTL and complete flow configurations are not included, so a fresh RTL-to-GDS rerun is not demonstrated here.
+VSD workshop (2021). I studied the SKY130 physical design flow and worked through custom inverter layout in Magic, LEF generation, synthesis, floorplanning, placement, CTS and routing.
 
+The detailed workshop notes and screenshots below are historical learning material. Standalone source/layout and a complete rerunnable flow are not tracked.
 
+## Workshop notes
 
 This repository contains all the information present in the Advanced Physical Design using OpenLANE/Sky 130 workshop conducted by VSD.
 
