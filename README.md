@@ -1,6 +1,6 @@
 # Advanced-Physical-Design-using-OpenLANE-Sky130
 
-VSD workshop (2021). I studied the SKY130 physical design flow and worked through custom inverter layout in Magic, LEF generation, synthesis, floorplanning, placement, CTS and routing.
+VSD workshop (16–20 October 2020, verified against the completion certificate). I studied the SKY130 physical design flow and worked through custom inverter layout in Magic, LEF generation, synthesis, floorplanning, placement, CTS and routing.
 
 The detailed notes and screenshots below document my workshop exercises.
 
