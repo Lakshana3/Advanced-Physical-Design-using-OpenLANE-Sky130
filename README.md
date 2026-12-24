@@ -2,7 +2,7 @@
 
 VSD workshop (2021). I studied the SKY130 physical design flow and worked through custom inverter layout in Magic, LEF generation, synthesis, floorplanning, placement, CTS and routing.
 
-The detailed workshop notes and screenshots below are historical learning material. Standalone source/layout and a complete rerunnable flow are not tracked.
+The detailed notes and screenshots below document my workshop exercises.
 
 ## Workshop notes
 
